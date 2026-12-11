@@ -1,1 +1,1 @@
-# -liderazgo_wrapped_2026
+# liderazgo_wrapped_2026
